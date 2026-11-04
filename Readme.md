@@ -9,7 +9,7 @@ sudo apt install rlwrap (so that arrow keys will work)
 rlwrap sqlite3 db/app.db
 
 .headers on
-.mode column
+.mode column (to correct formatting)
 .width auto
 
 ## to seed the data for practise 
