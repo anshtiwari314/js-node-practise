@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Home Page</title>
+</head>
+<body>
+    <!-- 1. Outputting a simple variable -->
+    <h1>Welcome back, <%= username %>!</h1>
+    <p>Account Type: <%= role %></p>
+
+    <!-- 2. Using an If/Else conditional statement -->
+    <% if (role === 'Admin') { %>
+        <button>Open Admin Dashboard</button>
+    <% } %>
+
+    <h3>Your Hobbies:</h3>
+    <ul>
+        <!-- 3. Using a For Loop to iterate over an array -->
+        <% hobbies.forEach(function(hobby) { %>
+            <li><%= hobby %></li>
+        <% }); %>
+    </ul>
+</body>
+</html>
