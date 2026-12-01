@@ -44,3 +44,18 @@ available under req.body
 It is a simple template engine used in Node.js to generate dynamic HTML pages.
 
 When a user requests a page, the Node.js server executes the JavaScript inside the template, injects the results into the HTML, and sends a fully built web page back to the user.
+
+## debounce & throttle 
+in throttle 
+u can only call the same function only after certain time after first call (threshold)
+
+debounce resets time every call 
+
+## event drive programming 
+Event-driven programming is a development paradigm where the execution flow of an application is determined by events.
+
+such as user actions (mouse clicks, key presses), sensor outputs, or messages from other programs.
+
+Instead of waiting for tasks to finish sequentially (blocking the program), 
+ 
+Node.js registers a listener, continues executing other tasks, and reacts immediately when an event occurs.

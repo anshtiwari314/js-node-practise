@@ -16,15 +16,21 @@ function throttle(fn,threshold){
     let lastRun = 0
     return (...args)=>{
         let now = Date.now();
-        if(now - lastRun > threshold){
+        if(now - lastRun >= threshold){
             lastRun = now;
             fn(...args);
         } 
     }
 }
 
-const thorttleSearch = throttle((q)=>console.log('throttle execution',q),50)
+const thorttleSearch = throttle((q)=>console.log('throttle execution',q),100)
 thorttleSearch('h')
 thorttleSearch('he')
+thorttleSearch('hel')
 
-setTimeout(()=>thorttleSearch('hel'),200)
+setTimeout(()=>thorttleSearch('helllo'),200)
+
+//throttle 
+// u can only call the same function only after certain time 
+
+//debounce resets time every call 
